@@ -411,3 +411,17 @@ p {
     font-size: 0.85rem;
   }
 }
+
+/* hero photo framing (desktop square card, phone keeps the whole body) */
+.img-w {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
+@media (max-width: 600px) {
+  .img-w {
+    aspect-ratio: 3 / 4;
+    object-position: 50% 50%;
+  }
+}
